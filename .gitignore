@@ -1,0 +1,6 @@
+private/
+**/target/
+*.log
+*.hprof
+
+__pycache__/
